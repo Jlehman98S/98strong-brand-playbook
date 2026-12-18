@@ -1,2 +1,5 @@
 /config.js
   Cache-Control: no-cache
+
+/plan/*
+  X-Robots-Tag: noindex, nofollow

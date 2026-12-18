@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ku Stevens · Personal Brand Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--panel:#151515;--line:#2a2a2a;--text:#f4efe7;--muted:#a9a29a;--gold:#d9a330;--cream:#f7ecdc;--ink:#141414}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Barlow Condensed",Impact,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;margin:0;line-height:1.05}
+main{max-width:1240px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:16px;padding:18px 20px;max-width:1240px;margin:0 auto}
+header img{height:44px}header span{color:var(--muted);font:700 italic 20px "Barlow Condensed";text-transform:uppercase}
+.hero{padding:28px 0 36px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(56px,12vw,140px);letter-spacing:-.01em}
+.hero h1 em{color:var(--gold);font-style:inherit}
+.meta{color:var(--muted);margin:6px 0 18px}
+.quote{font-size:clamp(18px,2.4vw,24px);max-width:62ch;margin:0 0 28px;line-height:1.4}
+.strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.strip i{height:64px;background:var(--panel);border:1px solid var(--line);border-radius:6px;position:relative}
+.strip i.on{background:var(--gold);border-color:var(--gold)}
+.strip i::after{content:attr(data-n);position:absolute;bottom:4px;left:6px;font:700 italic 15px "Barlow Condensed";color:var(--muted)}
+.strip i.on::after{color:var(--ink)}
+.pct{display:flex;justify-content:space-between;margin-top:10px;color:var(--muted);font-size:14px}
+.pct b{color:var(--gold);font:800 italic 22px "Barlow Condensed"}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section>h2{font-size:clamp(32px,5vw,48px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card,.val,.th{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3,.val h3,.th h3{font-size:26px;margin-bottom:6px}.card p,.val p,.th p{margin:0;color:var(--muted)}
+.first{background:var(--cream);color:var(--ink);border-radius:12px;padding:26px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.first .big{grid-column:1/-1;font:800 italic clamp(26px,4vw,40px)/1.1 "Barlow Condensed";text-transform:uppercase}
+.first small{display:block;font-weight:600;text-transform:uppercase;font-size:13px;color:#6b5a3e;margin-bottom:2px}
+.flow{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.flow div{padding:18px;border-radius:10px;background:var(--panel);border:1px solid var(--line)}
+.flow div:last-child{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.flow small{display:block;font-size:13px;font-weight:600;opacity:.75;margin-bottom:4px}
+.flow p{margin:0;font-weight:500}
+.prog{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.prog li{border:1px solid var(--gold);color:var(--gold);padding:6px 12px;border-radius:99px;font-size:14px}
+.card .goal{color:var(--text)}.goal{font-size:clamp(20px,2.6vw,26px);line-height:1.35;margin:0;max-width:60ch}
+.bio{white-space:pre-line;font-size:18px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:20px;max-width:520px}
+button{font:600 15px Inter;background:var(--gold);color:var(--ink);border:0;border-radius:8px;padding:12px 18px;min-height:44px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.th span{color:var(--gold);font-weight:600;font-size:13px}
+.ideas{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:18px}
+.idea{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:44px}
+.idea:has(input:checked){border-color:var(--gold)}.idea:has(input:checked) span{text-decoration:line-through;color:var(--muted)}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--gold);flex:none;margin:0}
+ol.road{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.wk{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.wk label{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;cursor:pointer}
+.wk .n{font:800 italic 22px "Barlow Condensed";text-transform:uppercase}.wk .d{width:100%;color:var(--muted);font-size:14px;padding-left:32px}
+.wk b{font-size:17px}.wk p{margin:2px 0 8px;color:var(--muted)}
+.wk.done{border-color:var(--gold)}.wk.done b{color:var(--gold)}
+.note,textarea{width:100%;font:16px Inter;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.rev{padding:20px;border-radius:10px;background:var(--cream);color:var(--ink);display:grid;gap:8px}
+.rev b{font:800 italic 24px "Barlow Condensed";text-transform:uppercase}
+.rev textarea{background:#fff;color:var(--ink);border-color:#d8cbb4;min-height:64px}
+.care{background:var(--panel);border:1px solid var(--gold);border-radius:10px;padding:20px;margin-top:14px}
+.care b{color:var(--gold)}
+footer{padding:36px 20px 60px;color:var(--muted);font-size:14px;max-width:1240px;margin:0 auto}
+@media(max-width:640px){.wk{grid-template-columns:1fr}.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.strip i{height:44px}}
+@media(prefers-reduced-motion:no-preference){.strip i,.wk{transition:background .2s,border-color .2s}}
+</style></head><body>
+<header><img alt="98Strong" src="data:image/png;base64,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"><span>Personal Brand Plan</span></header>
+<main>
+<div class="hero">
+ <h1>Ku’s <em>12-week</em> plan</h1>
+ <div class="meta">Washington State University · XC/Track · @ku_stevens · Dec 21, 2026 – Mar 14, 2027</div>
+ <p class="quote">“I’m a role model for our Native youth. I host youth running camps to promote a healthy, spiritually grounded lifestyle.”</p>
+ <div class="strip" id="strip"><i data-i="0"></i><i data-i="1"></i><i data-i="2"></i><i data-i="3"></i><i data-i="4"></i><i data-i="5"></i><i data-i="6"></i><i data-i="7"></i><i data-i="8"></i><i data-i="9"></i><i data-i="10"></i><i data-i="11"></i></div>
+ <div class="pct"><span>Tick off each week as you go</span><span><b id="pct">0</b> of 12 weeks done</span></div>
+</div>
+
+<section>
+ <h2>Your first move</h2>
+ <p class="sub">One small thing you can actually finish. Starting small and finishing beats planning big and skipping.</p>
+ <div class="first">
+  <div class="big">Do a lifestyle post!</div>
+  <div><small>When</small>Mornings. Gather photos from my 2 digital cameras first.</div>
+  <div><small>Weekly work blocks</small>Mornings at 9am</div>
+  <div><small>Feedback from</small>My friend Bella, who knows social media well</div>
+  <div><small>First check-in</small>Pick a date with your 98Strong rep</div>
+ </div>
+</section>
+
+<section>
+ <h2>What you stand for</h2>
+ <p class="sub">Your values and goal, in your words. Every post in this plan should point back here.</p>
+ <div class="grid"><div class="val"><h3>Spirituality</h3><p>Choosing traditional gatherings.</p></div><div class="val"><h3>Morals</h3><p>Always making decisions with a positive intent.</p></div></div>
+ <div class="card" style="margin-top:14px"><h3>Your goal</h3><p class="goal">Amplify my values and share or teach them to my audience.</p><ul class="prog"><li>More running camps</li><li>More reach</li><li>More of my art</li><li>Music event partners</li></ul></div>
+</section>
+
+<section>
+ <h2>Where you are, where you’re going</h2>
+ <p class="sub">Your playbook feels <b style="color:var(--gold)">Exactly me</b>. “Honestly really like the way it’s looking. Looks human.” Add more concert and festival photos.</p>
+ <div class="flow">
+  <div><small>On your profile today</small><p>My drive to influence my people and the youth</p></div>
+  <div><small>Missing or unclear</small><p>My spirituality</p></div>
+  <div><small>What it should express</small><p>More of my general lifestyle, with more photos of my spiritual commitments</p></div>
+  <div><small>The one gap you’ll close first</small><p>More posts. More substance.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>Your bio</h2>
+ <p class="sub">Your draft from Session 3.</p>
+ <div class="bio" id="bio">Taboosi Dicutta • Northern NV Paiute
+@wsucougarxctf 📍
+Feature of @remainingnative👇👇👇</div>
+ <p><button id="copy">Copy bio</button> <span id="copied" style="color:var(--muted)"></span></p>
+</section>
+
+<section>
+ <h2>Your two content lanes</h2>
+ <p class="sub">Come back to these again and again. Tick each story idea once it’s posted.</p>
+ <div class="grid"><div class="th"><span>Lane 1</span><h3>Spiritual reset</h3><p>How I clean myself up spiritually, using sage and other herbs. You decide what is shared and what stays sacred.</p></div><div class="th"><span>Lane 2</span><h3>My art thesis show</h3><p>The process, the pieces and the night itself.</p></div></div>
+ <div class="ideas"><label class="idea"><input type="checkbox" id="i0"><span>Concert pics</span></label><label class="idea"><input type="checkbox" id="i1"><span>Workout snippets</span></label><label class="idea"><input type="checkbox" id="i2"><span>Holiday family pics (only the ones your family is OK with)</span></label><label class="idea"><input type="checkbox" id="i3"><span>Reuniting with old friends</span></label><label class="idea"><input type="checkbox" id="i4"><span>Speaking engagements</span></label><label class="idea"><input type="checkbox" id="i5"><span>Running content</span></label></div>
+</section>
+
+<section>
+ <h2>The 12-week roadmap</h2>
+ <p class="sub">One post a week, built around practice, class, travel and rest. Swap weeks around if your schedule changes. Private drafts count. Check-ins at 30, 60 and 90 days.</p>
+ <ol class="road"><li class="wk" data-i="0"><label><input type="checkbox" id="w0"><span class="n">Week 1</span><span class="d">Dec 21 – Dec 27</span></label><div><b>Your first lifestyle post</b><p>Pull your favorites from both digital cameras and post one lifestyle set.</p><input class="note" id="wn0" placeholder="Link or note"></div></li><li class="wk" data-i="1"><label><input type="checkbox" id="w1"><span class="n">Week 2</span><span class="d">Dec 28 – Jan 3</span></label><div><b>Reuniting with old friends</b><p>Holiday break hangouts. Only post people who are OK with it.</p><input class="note" id="wn1" placeholder="Link or note"></div></li><li class="wk" data-i="2"><label><input type="checkbox" id="w2"><span class="n">Week 3</span><span class="d">Jan 4 – Jan 10</span></label><div><b>Spiritual reset</b><p>Your sage and herbs routine, shared as much as feels right.</p><input class="note" id="wn2" placeholder="Link or note"></div></li><li class="wk" data-i="3"><label><input type="checkbox" id="w3"><span class="n">Week 4</span><span class="d">Jan 11 – Jan 17</span></label><div><b>Workout snippets</b><p>Short clips from training, with one line on why you run.</p><input class="note" id="wn3" placeholder="Link or note"></div></li><li class="rev"><b>30-day check-in · Jan 17</b><textarea id="r0a" placeholder="What’s working?"></textarea><textarea id="r0b" placeholder="What felt hard?"></textarea><textarea id="r0c" placeholder="What’s next?"></textarea></li><li class="wk" data-i="4"><label><input type="checkbox" id="w4"><span class="n">Week 5</span><span class="d">Jan 18 – Jan 24</span></label><div><b>Art in progress</b><p>A sneak peek of a thesis-show piece and the idea behind it.</p><input class="note" id="wn4" placeholder="Link or note"></div></li><li class="wk" data-i="5"><label><input type="checkbox" id="w5"><span class="n">Week 6</span><span class="d">Jan 25 – Jan 31</span></label><div><b>Speaking engagement</b><p>A recap: one photo, one message you shared, one thing you learned.</p><input class="note" id="wn5" placeholder="Link or note"></div></li><li class="wk" data-i="6"><label><input type="checkbox" id="w6"><span class="n">Week 7</span><span class="d">Feb 1 – Feb 7</span></label><div><b>What I eat to run</b><p>Your nutrition know-how. One meal or habit, explained simply.</p><input class="note" id="wn6" placeholder="Link or note"></div></li><li class="wk" data-i="7"><label><input type="checkbox" id="w7"><span class="n">Week 8</span><span class="d">Feb 8 – Feb 14</span></label><div><b>Running with purpose</b><p>Training content that ties back to the camps and the Remembrance Run.</p><input class="note" id="wn7" placeholder="Link or note"></div></li><li class="rev"><b>60-day check-in · Feb 14</b><textarea id="r1a" placeholder="What’s working?"></textarea><textarea id="r1b" placeholder="What felt hard?"></textarea><textarea id="r1c" placeholder="What’s next?"></textarea></li><li class="wk" data-i="8"><label><input type="checkbox" id="w8"><span class="n">Week 9</span><span class="d">Feb 15 – Feb 21</span></label><div><b>Concert + festival set</b><p>Post the concert pics and list 3 music events you’d love to work with.</p><input class="note" id="wn8" placeholder="Link or note"></div></li><li class="wk" data-i="9"><label><input type="checkbox" id="w9"><span class="n">Week 10</span><span class="d">Feb 22 – Feb 28</span></label><div><b>Art thesis show</b><p>Build-up or recap posts from the show.</p><input class="note" id="wn9" placeholder="Link or note"></div></li><li class="wk" data-i="10"><label><input type="checkbox" id="w10"><span class="n">Week 11</span><span class="d">Mar 1 – Mar 7</span></label><div><b>Sunday reset + reading</b><p>Your Sunday deep clean and the book you’re on.</p><input class="note" id="wn10" placeholder="Link or note"></div></li><li class="wk" data-i="11"><label><input type="checkbox" id="w11"><span class="n">Week 12</span><span class="d">Mar 8 – Mar 14</span></label><div><b>Look back + next camp</b><p>Pin your 3 best posts and tease your next youth camp.</p><input class="note" id="wn11" placeholder="Link or note"></div></li><li class="rev"><b>90-day check-in · Mar 14</b><textarea id="r2a" placeholder="What’s working?"></textarea><textarea id="r2b" placeholder="What felt hard?"></textarea><textarea id="r2c" placeholder="What’s next?"></textarea></li></ol>
+</section>
+
+<section>
+ <h2>Your guardrails</h2>
+ <div class="grid">
+  <div class="card"><h3>Happy to share</h3><p>More of my art</p></div>
+  <div class="card"><h3>Keeping private</h3><p>My family’s privacy</p></div>
+  <div class="card"><h3>This month’s focus</h3><p><b style="color:var(--gold)">Brand Relationships.</b> Suggested, since you left it open. You want to partner with music events, so let’s build toward that.</p></div>
+ </div>
+ <div class="care"><b>Heads up:</b> Family privacy comes first. Before any holiday or family post, check with the people in it. Ceremony and spiritual practice are yours to share or keep.</div>
+</section>
+</main>
+<footer>Built from your Personal Brand Playbook answers with 98Strong. Your ticks and notes save in this browser only. Bring them to each check-in with your 98Strong rep.</footer>
+<script>
+{
+const K="98s-plan-ku";let S={};try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const els=[...document.querySelectorAll("main input,main textarea")];
+els.forEach(el=>{if(el.id in S){el.type==="checkbox"?el.checked=S[el.id]:el.value=S[el.id]}});
+const paint=()=>{let n=0;document.querySelectorAll(".wk").forEach(w=>{const on=w.querySelector("input[type=checkbox]").checked;w.classList.toggle("done",on);document.querySelector('#strip i[data-i="'+w.dataset.i+'"]').classList.toggle("on",on);n+=on});document.getElementById("pct").textContent=n};
+document.querySelectorAll("#strip i").forEach(i=>i.dataset.n=+i.dataset.i+1);
+els.forEach(el=>el.addEventListener("input",()=>{S[el.id]=el.type==="checkbox"?el.checked:el.value;save();paint()}));
+paint();
+document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.getElementById("bio").innerText);document.getElementById("copied").textContent="Copied"}catch(e){document.getElementById("copied").textContent="Select the text above to copy it"}});
+}
+</script>
+</body></html>
